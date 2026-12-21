@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What AI takes</title>
-<meta name="claude:search" content="A critical website on the environmental and public cost of artificial intelligence: electricity, power bills, carbon emissions, air pollution and health, water, metals and e-waste. It opens with an illustrated data centre draining resources from the land around it, then sets out sourced figures with bar charts and a calculator that scales your own AI prompts up to billions a day. A switch rewrites the text as satire with the same numbers. Styled like a scientific plate in white with red, blue and copper inks; similar to an environmental campaign site or data-journalism exposé.">
+<meta name="claude:search" content="A critical website on the environmental and public cost of artificial intelligence: electricity, power bills, carbon emissions, air pollution and health, water, metals and e-waste. It opens with an illustrated data centre draining resources from the land around it, then sets out sourced figures with bar charts and a calculator that scales your own AI prompts up to billions a day. A switch rewrites the text as satire with the same numbers, and a closing section estimates what it cost to build the site itself with AI. Styled like a scientific plate in white with red, blue and copper inks; similar to an environmental campaign site or data-journalism exposé.">
 <meta name="description" content="AI data centres are burning through electricity, water and metal, raising power bills and pollution. Sourced figures on what AI really costs the planet.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="What AI takes">
@@ -45,7 +45,7 @@ nav .scroll a:hover{color:var(--pow)}
 nav .tone{margin-left:auto}
 @media(max-width:600px){nav b{display:none}nav .tone{padding:0 12px;font-size:14px}}
 </style>
-<nav><div class="wrap"><b>What AI takes</b><div class="scroll"><a href="#power">Power</a><a href="#bills">Your bill</a><a href="#carbon">Carbon</a><a href="#air">Air</a><a href="#water">Water</a><a href="#metals">Metals</a><a href="#waste">E-waste</a><a href="#scale">Scale</a><a href="#worse">Worse than it looks</a><a href="#act">What you can do</a><a href="#sources">Sources</a></div><button class="tone" type="button" aria-pressed="false">Make it funny</button></div></nav>
+<nav><div class="wrap"><b>What AI takes</b><div class="scroll"><a href="#power">Power</a><a href="#bills">Your bill</a><a href="#carbon">Carbon</a><a href="#air">Air</a><a href="#water">Water</a><a href="#metals">Metals</a><a href="#waste">E-waste</a><a href="#scale">Scale</a><a href="#worse">Worse than it looks</a><a href="#confession">This site's cost</a><a href="#act">What you can do</a><a href="#sources">Sources</a></div><button class="tone" type="button" aria-pressed="false">Make it funny</button></div></nav>
 
 <style>
 .hero{background:var(--sky);padding-bottom:0}
@@ -317,6 +317,25 @@ input[type=number],select{font:16px Literata,Georgia,serif;width:100%;min-height
  </div>
 </section>
 
+<section class="band" id="confession" style="background:#10131a;color:#e8ebf0">
+ <div class="wrap two">
+  <div>
+   <h2 style="color:#ff5a5f" data-joke="Confession: this website about AI’s appetite was built by… AI. Yes, we see it.">Confession: this site was built with AI too</h2>
+   <p data-joke="Every word, chart and line of code here was written by Claude, an AI model, over about 150 requests, plus a separate AI fact-checker that ran for 26 minutes. Each request dragged a huge conversation along with it, which is the expensive kind. Do as we say, not as we did.">Every word, chart and line of code here was written by Claude, an AI model made by Anthropic, over roughly 150 requests, including a separate AI agent that spent about 26 minutes fact-checking it. Each request carried a long conversation and many files with it, the most energy-hungry kind of AI use.</p>
+   <p style="opacity:.85">Anthropic doesn't publish per-request energy figures, so this is a rough estimate. Epoch AI calculates that a request with a long input uses about 2.5 Wh, and one with a very long input about 40 Wh. Water and CO₂ use Google's per-Wh ratios. Model training, GitHub's hosting, your visit and each monthly refresh are not counted.</p>
+  </div>
+  <div>
+   <div class="facts" style="--line:#3a404c">
+    <div><span class="big" style="color:#ff5a5f">0.4–6 kWh</span><br><span style="opacity:.85">electricity, or 25–400 phone charges</span></div>
+    <div><span class="big" style="color:#5aa8f0">0.4–7 L</span><br><span style="opacity:.85">water, up to about 28 glasses</span></div>
+    <div><span class="big" style="color:#e0904f">50–780 g</span><br><span style="opacity:.85">CO₂-equivalent, by Google's own accounting</span></div>
+    <div><span class="big">~150</span><br><span style="opacity:.85">AI requests, each with a long context</span></div>
+   </div>
+   <p style="opacity:.85;margin-top:18px" data-joke="Small for one site. Now picture every company “building with AI” at once.">Small for one website. The problem is millions of people and companies now building everything this way.</p>
+  </div>
+ </div>
+</section>
+
 <style>
 #act ul{padding-left:1.2em;display:grid;gap:10px;max-width:70ch;margin:0}
 </style>
@@ -373,6 +392,7 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
    <li><a href="https://www.eesi.org/articles/view/data-centers-and-water-consumption">EESI — Data centers and water (fewer than a third track water, 2016)</a></li>
    <li><a href="https://fpanalytics.foreignpolicy.com/wp-content/uploads/sites/5/2025/10/FPA-JCDREAM-October-2025-Part-2-final.pdf">Foreign Policy Analytics — AI and the critical minerals crunch</a></li>
    <li><a href="https://www.fastcompany.com/91389228/google-did-the-math-on-ais-energy-footprint">Fast Company — Google's per-prompt figures</a></li>
+   <li><a href="https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use">Epoch AI — How much energy does ChatGPT use? (long-input estimates)</a></li>
   </ol>
  </div>
 </section>
