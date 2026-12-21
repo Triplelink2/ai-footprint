@@ -321,15 +321,16 @@ input[type=number],select{font:16px Literata,Georgia,serif;width:100%;min-height
  <div class="wrap two">
   <div>
    <h2 style="color:#ff5a5f" data-joke="Confession: this website about AI’s appetite was built by… AI. Yes, we see it.">Confession: this site was built with AI too</h2>
-   <p data-joke="Every word, chart and line of code here was written by Claude, an AI model, over about 150 requests, plus a separate AI fact-checker that ran for 26 minutes. Each request dragged a huge conversation along with it, which is the expensive kind. Do as we say, not as we did.">Every word, chart and line of code here was written by Claude, an AI model made by Anthropic, over roughly 150 requests, including a separate AI agent that spent about 26 minutes fact-checking it. Each request carried a long conversation and many files with it, the most energy-hungry kind of AI use.</p>
-   <p style="opacity:.85">Anthropic doesn't publish per-request energy figures, so this is a rough estimate. Epoch AI calculates that a request with a long input uses about 2.5 Wh, and one with a very long input about 40 Wh. Water and CO₂ use Google's per-Wh ratios. Model training, GitHub's hosting, your visit and each monthly refresh are not counted.</p>
+   <p data-joke="Every word, chart and line of code here was written by Claude, an AI model, plus a separate AI fact-checker. And every month, an AI comes back to update the numbers and adds its own bill to the tally below. Each request drags a huge conversation along with it, the expensive kind. Do as we say, not as we did.">Every word, chart and line of code here was written by Claude, an AI model made by Anthropic, including a separate AI agent that spent about 26 minutes fact-checking it. Every month an AI refresh checks the figures again, and adds its own work to the running total below. Each request carries a long conversation and many files with it, the most energy-hungry kind of AI use.</p>
+   <p style="opacity:.85">Anthropic doesn't publish per-request energy figures, so this is a rough estimate. Epoch AI calculates that a request with a long input uses about 2.5 Wh, and one with a very long input about 40 Wh. Water and CO₂ use Google's per-Wh ratios. Model training, GitHub's hosting and your visit are not counted.</p>
+   <p style="opacity:.85" id="bt"></p>
   </div>
   <div>
    <div class="facts" style="--line:#3a404c">
-    <div><span class="big" style="color:#ff5a5f">0.4–6 kWh</span><br><span style="opacity:.85">electricity, or 25–400 phone charges</span></div>
-    <div><span class="big" style="color:#5aa8f0">0.4–7 L</span><br><span style="opacity:.85">water, up to about 28 glasses</span></div>
-    <div><span class="big" style="color:#e0904f">50–780 g</span><br><span style="opacity:.85">CO₂-equivalent, by Google's own accounting</span></div>
-    <div><span class="big">~150</span><br><span style="opacity:.85">AI requests, each with a long context</span></div>
+    <div><span class="big" style="color:#ff5a5f" id="be"></span><br><span style="opacity:.85" id="bec"></span></div>
+    <div><span class="big" style="color:#5aa8f0" id="bw"></span><br><span style="opacity:.85" id="bwc"></span></div>
+    <div><span class="big" style="color:#e0904f" id="bc"></span><br><span style="opacity:.85">CO₂-equivalent, by Google's own accounting</span></div>
+    <div><span class="big" id="br"></span><br><span style="opacity:.85">AI requests so far, each with a long context</span></div>
    </div>
    <p style="opacity:.85;margin-top:18px" data-joke="Small for one site. Now picture every company “building with AI” at once.">Small for one website. The problem is millions of people and companies now building everything this way.</p>
   </div>
@@ -444,6 +445,21 @@ const gk=2.5e9*0.34*365/1000,gl=2.5e9*0.34*LPW*365/1000;
 function gpt(){$('gpt').textContent=`2.5 billion prompts a day at 0.34 Wh is about ${big(gk)} kWh and ${big(gl)} litres of water a year — enough power for about ${big(gk/10500)} US homes, from one chatbot's plain text, before images, video, agents or training.`+(funny?' Some of it, presumably, making emails sound less passive-aggressive.':'')}
 $('n').addEventListener('input',run);$('m').addEventListener('change',run);$('u').addEventListener('input',run);
 document.querySelectorAll('.presets button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.n)$('n').value=b.dataset.n;if(b.dataset.u)$('u').value=b.dataset.u;run()}));
+// Running tally of AI work on this site. Monthly refreshes append an entry.
+const BUILD=[
+ {date:'2026-12',what:'Built and fact-checked',requests:150}
+];
+{
+ const n=BUILD.reduce((a,b)=>a+b.requests,0),lo=n*2.5,hi=n*40,r=x=>x<10?x.toFixed(1):Math.round(x).toLocaleString();
+ $('br').textContent='~'+n.toLocaleString();
+ $('be').textContent=`${r(lo/1000)}–${r(hi/1000)} kWh`;
+ $('bec').textContent=`electricity, or ${Math.round(lo/15).toLocaleString()}–${Math.round(hi/15).toLocaleString()} phone charges`;
+ $('bw').textContent=`${r(lo*LPW/1000)}–${r(hi*LPW/1000)} L`;
+ $('bwc').textContent=`water, up to about ${Math.round(hi*LPW/250).toLocaleString()} glasses`;
+ $('bc').textContent=hi*GPW>=1000?`${r(lo*GPW/1000)}–${r(hi*GPW/1000)} kg`:`${Math.round(lo*GPW)}–${Math.round(hi*GPW)} g`;
+ const runs=BUILD.length-1;
+ $('bt').textContent=runs?`Includes ${runs} monthly refresh${runs>1?'es':''} since the site was built, most recently ${BUILD[BUILD.length-1].date}.`:'Monthly refreshes are added here as they run.';
+}
 let saved=null;try{saved=localStorage.getItem('aiTone')}catch(e){}
 setTone(location.hash==='#funny'||saved==='funny',true);
 }
