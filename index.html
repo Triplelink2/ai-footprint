@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What AI takes</title>
-<meta name="claude:search" content="A critical website on the environmental and public cost of artificial intelligence: electricity, power bills, carbon emissions, air pollution and health, water, metals and e-waste. It opens with an illustrated data centre draining resources from the land around it, then sets out sourced figures with bar charts and a calculator that scales your own AI prompts up to billions a day. Styled like a scientific plate in white with red, blue and copper inks; similar to an environmental campaign site or data-journalism exposé.">
+<meta name="claude:search" content="A critical website on the environmental and public cost of artificial intelligence: electricity, power bills, carbon emissions, air pollution and health, water, metals and e-waste. It opens with an illustrated data centre draining resources from the land around it, then sets out sourced figures with bar charts and a calculator that scales your own AI prompts up to billions a day. A switch rewrites the text as satire with the same numbers. Styled like a scientific plate in white with red, blue and copper inks; similar to an environmental campaign site or data-journalism exposé.">
 <meta name="description" content="AI data centres are burning through electricity, water and metal, raising power bills and pollution. Sourced figures on what AI really costs the planet.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="What AI takes">
@@ -40,8 +40,12 @@ nav b{font-size:18px;flex:none;color:var(--pow)}
 nav .scroll{display:flex;gap:18px;font-size:15px}
 nav .scroll a{flex:none;color:var(--ink);text-decoration:none;padding:10px 0}
 nav .scroll a:hover{color:var(--pow)}
+.tone{flex:none;font:600 15px Literata,Georgia,serif;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--pow);background:var(--bg);color:var(--pow);cursor:pointer}
+.tone[aria-pressed=true]{background:var(--pow);color:#fff}
+nav .tone{margin-left:auto}
+@media(max-width:600px){nav b{display:none}nav .tone{padding:0 12px;font-size:14px}}
 </style>
-<nav><div class="wrap"><b>What AI takes</b><div class="scroll"><a href="#power">Power</a><a href="#bills">Your bill</a><a href="#carbon">Carbon</a><a href="#air">Air</a><a href="#water">Water</a><a href="#metals">Metals</a><a href="#waste">E-waste</a><a href="#scale">Scale</a><a href="#worse">Worse than it looks</a><a href="#act">What you can do</a><a href="#sources">Sources</a></div></div></nav>
+<nav><div class="wrap"><b>What AI takes</b><div class="scroll"><a href="#power">Power</a><a href="#bills">Your bill</a><a href="#carbon">Carbon</a><a href="#air">Air</a><a href="#water">Water</a><a href="#metals">Metals</a><a href="#waste">E-waste</a><a href="#scale">Scale</a><a href="#worse">Worse than it looks</a><a href="#act">What you can do</a><a href="#sources">Sources</a></div><button class="tone" type="button" aria-pressed="false">Make it funny</button></div></nav>
 
 <style>
 .hero{background:var(--sky);padding-bottom:0}
@@ -56,9 +60,10 @@ nav .scroll a:hover{color:var(--pow)}
 <header class="band hero">
  <div class="wrap">
   <div>
-   <h1>AI is burning through our power, water and metal — and the bill is landing on everyone else</h1>
-   <p>Data centres swallowed about 485 terawatt-hours of electricity in 2025, and AI-focused ones grew their use by half in a single year. Tech giants' emissions are climbing, neighbours' power bills are rising, and the air near these sites is getting dirtier.</p>
+   <h1 data-joke="AI is drinking our water, eating the power grid and sending you the bill. So helpful!">AI is burning through our power, water and metal — and the bill is landing on everyone else</h1>
+   <p data-joke="Data centres slurped about 485 terawatt-hours of electricity in 2025, and the AI-focused ones grew their appetite 50% in one year, like a teenager who just discovered snacks. Emissions are up, power bills are up, and the neighbours’ air now comes with a subtle hint of diesel.">Data centres swallowed about 485 terawatt-hours of electricity in 2025, and AI-focused ones grew their use by half in a single year. Tech giants' emissions are climbing, neighbours' power bills are rising, and the air near these sites is getting dirtier.</p>
    <p class="mute">Every figure links to the IEA, national labs, peer-reviewed studies or the companies' own reports. Updated December 2026.</p>
+   <p><button class="tone" type="button" aria-pressed="false">Make it funny</button></p>
   </div>
   <svg viewBox="0 0 640 460" role="img" aria-label="Illustration of a data centre draining electricity, water and minerals from the land around it, with smoke, steam and e-waste flowing out">
    <defs>
@@ -117,10 +122,10 @@ nav .scroll a:hover{color:var(--pow)}
 </style>
 <section class="band stats" aria-label="Key figures">
  <div class="wrap">
-  <div><b>+50%</b><span>jump in electricity used by AI-focused data centres in 2025 alone (IEA)</span></div>
-  <div><b class="r">+25%</b><span>rise in Microsoft's total emissions in 2025, driven by AI data centres</span></div>
-  <div><b>~$70</b><span>extra a month on family power bills in the PJM grid by 2028, projected (NRDC)</span></div>
-  <div><b class="r">1,300</b><span>US premature deaths a year by 2030 from data-centre air pollution, estimated (UC Riverside, Caltech)</span></div>
+  <div><b>+50%</b><span data-joke="jump in AI data-centre electricity in 2025 alone. Your gym gains could never (IEA)">jump in electricity used by AI-focused data centres in 2025 alone (IEA)</span></div>
+  <div><b class="r">+25%</b><span data-joke="rise in Microsoft’s emissions in 2025. The “carbon negative by 2030” plan is going great">rise in Microsoft's total emissions in 2025, driven by AI data centres</span></div>
+  <div><b>~$70</b><span data-joke="extra a month on PJM family bills by 2028, projected. Congrats, you’re an AI investor now (NRDC)">extra a month on family power bills in the PJM grid by 2028, projected (NRDC)</span></div>
+  <div><b class="r">1,300</b><span data-joke="estimated US premature deaths a year by 2030 from data-centre air pollution. We looked for a joke here. There isn’t one (UC Riverside, Caltech)">US premature deaths a year by 2030 from data-centre air pollution, estimated (UC Riverside, Caltech)</span></div>
  </div>
 </section>
 
@@ -140,8 +145,8 @@ blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--pow);fon
 <section class="band" id="power">
  <div class="wrap two">
   <div>
-   <h2 style="color:var(--pow)">Power: AI is the fastest-growing drain on the grid</h2>
-   <p>Data centres used about 415 TWh in 2024, and their demand has grown about 12% a year since 2017. In 2025 it jumped 17% to roughly 485 TWh, while AI-focused facilities shot up 50%.</p>
+   <h2 style="color:var(--pow)" data-joke="Power: AI treats the grid like an all-you-can-eat buffet">Power: AI is the fastest-growing drain on the grid</h2>
+   <p data-joke="Data centres used about 415 TWh in 2024 and had grown about 12% a year since 2017. Then 2025 happened: up 17% to roughly 485 TWh, while AI-focused sites jumped 50%. That’s not a growth curve, that’s a wall.">Data centres used about 415 TWh in 2024, and their demand has grown about 12% a year since 2017. In 2025 it jumped 17% to roughly 485 TWh, while AI-focused facilities shot up 50%.</p>
    <p>By 2030 the IEA expects data centres to need about as much electricity as all of Japan, with AI's share tripling. In the US, data centres alone account for nearly half of all new electricity demand to 2030.</p>
   </div>
   <div>
@@ -156,8 +161,8 @@ blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--pow);fon
 <section class="band" id="bills" style="background:var(--pan)">
  <div class="wrap two">
   <div>
-   <h2 style="color:var(--pow)">Your bill: families are paying for Big Tech's power</h2>
-   <p>PJM runs the grid for about 67 million people in 13 states and DC. When data-centre forecasts shot up, the price PJM pays to secure future power soared. Its auctions have cleared at the maximum allowed price, and those costs go straight onto household bills.</p>
+   <h2 style="color:var(--pow)" data-joke="Your bill: congratulations, you’re now sponsoring Big Tech’s electricity">Your bill: families are paying for Big Tech's power</h2>
+   <p data-joke="PJM runs the grid for about 67 million people in 13 states and DC. When tech companies announced they’d need, roughly, all the electricity, the price of securing future power went to the moon, and auctions hit the maximum allowed price. Guess whose bill that lands on. (Hint: yours.)">PJM runs the grid for about 67 million people in 13 states and DC. When data-centre forecasts shot up, the price PJM pays to secure future power soared. Its auctions have cleared at the maximum allowed price, and those costs go straight onto household bills.</p>
    <p>The NRDC estimates data-centre growth added $9.3 billion to one year's capacity costs, and that by 2028 an average family in the region will pay around $70 a month extra. Almost none of that money builds new power plants.</p>
    <p class="mute">Communities are pushing back: US states adopted nearly five times as many data-centre moratoria in the first seven months of 2026 as in all of 2025, over land, water and power prices.</p>
   </div>
@@ -173,8 +178,8 @@ blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--pow);fon
 <section class="band" id="carbon">
  <div class="wrap two">
   <div>
-   <h2>Carbon: AI is wrecking Big Tech's climate promises</h2>
-   <p>Every big AI company pledged to cut emissions. In 2025, the AI build-out sent them the other way. Microsoft's total emissions rose 25%, blamed mainly on its AI data centres. Google's rose 18%, its largest annual increase on record, driven largely by building AI chips and servers.</p>
+   <h2 data-joke="Carbon: “net zero” has entered the chat, and left">Carbon: AI is wrecking Big Tech's climate promises</h2>
+   <p data-joke="Every big AI company promised to cut emissions. Then they discovered AI. Microsoft’s total emissions rose 25% in 2025, mainly from its AI data centres. Google’s rose 18%, its biggest jump on record, mostly from building AI chips and servers. Climate pledges: now with hallucinations.">Every big AI company pledged to cut emissions. In 2025, the AI build-out sent them the other way. Microsoft's total emissions rose 25%, blamed mainly on its AI data centres. Google's rose 18%, its largest annual increase on record, driven largely by building AI chips and servers.</p>
    <blockquote>"Sustainability solutions are not scaling fast enough." — Microsoft, 2026 sustainability report</blockquote>
    <p>Worldwide, data-centre electricity already produces about 180 million tonnes of CO₂ a year. The IEA expects gas and coal to cover over 40% of the extra power data centres need to 2030, pushing their emissions up to a peak of about 320 million tonnes.</p>
   </div>
@@ -206,8 +211,8 @@ blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--pow);fon
 <section class="band" id="water">
  <div class="wrap two">
   <div>
-   <h2 style="color:var(--wat)">Water: most of it vanishes before the power even reaches the building</h2>
-   <p>Servers are cooled by evaporating water, and the power plants feeding them evaporate even more. US data centres consumed about 17 billion gallons directly for cooling in 2023, plus another 211 billion gallons through their electricity.</p>
+   <h2 style="color:var(--wat)" data-joke="Water: your chatbot is thirsty, and it didn’t bring a reusable bottle">Water: most of it vanishes before the power even reaches the building</h2>
+   <p data-joke="Servers are cooled by evaporating water, and the power plants feeding them evaporate even more. US data centres drank about 17 billion gallons directly for cooling in 2023, plus another 211 billion gallons through their electricity. That’s a lot of “five drops.”">Servers are cooled by evaporating water, and the power plants feeding them evaporate even more. US data centres consumed about 17 billion gallons directly for cooling in 2023, plus another 211 billion gallons through their electricity.</p>
    <p>Google's own water use jumped 34% in 2025 to 10.9 billion gallons, more than double 2021. Direct US data-centre use could double or even quadruple by 2028. And it lands on single towns: a typical 100 MW site drinks about 2 million litres a day, as much as roughly 6,500 households.</p>
    <p class="mute">Fewer than a third of operators even report their water use.</p>
   </div>
@@ -225,8 +230,8 @@ blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--pow);fon
 <section class="band" id="metals" style="background:var(--pan)">
  <div class="wrap two">
   <div>
-   <h2 style="color:var(--cu)">Metals: AI is digging up the earth faster than mines can keep up</h2>
-   <p>Copper carries power through every cable, busbar and cooling loop. Estimates of the copper data centres will need by 2030 range from 330,000–420,000 tonnes (Macquarie) up to about 1.1 million tonnes a year (Sprott), close to 3% of global demand. The IEA projects existing and planned mines will meet only about 70% of copper demand in 2035.</p>
+   <h2 style="color:var(--cu)" data-joke="Metals: we’re digging up the planet so a robot can write your cover letter">Metals: AI is digging up the earth faster than mines can keep up</h2>
+   <p data-joke="Copper runs through every cable, busbar and cooling loop, and AI wants a lot of it: 330,000–420,000 tonnes by 2030 (Macquarie), up to about 1.1 million tonnes a year (Sprott), close to 3% of global demand. The IEA expects mines to meet only about 70% of copper demand in 2035. Keep an eye on your plumbing.">Copper carries power through every cable, busbar and cooling loop. Estimates of the copper data centres will need by 2030 range from 330,000–420,000 tonnes (Macquarie) up to about 1.1 million tonnes a year (Sprott), close to 3% of global demand. The IEA projects existing and planned mines will meet only about 70% of copper demand in 2035.</p>
    <p>The chips depend on scarce elements — gallium, germanium, tantalum, indium and rare earths — mined and refined in a handful of countries, often with heavy local pollution.</p>
   </div>
   <div>
@@ -241,8 +246,8 @@ blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--pow);fon
 <section class="band" id="waste">
  <div class="wrap two">
   <div>
-   <h2>E-waste: today's AI chips are tomorrow's toxic trash</h2>
-   <p>The race for faster chips retires servers after just a few years. A 2024 study in Nature Computational Science projects generative AI's e-waste rising from about 2,600 tonnes in 2023 to as much as 2.5 million tonnes a year by 2030 without countermeasures — close to a thousandfold increase. E-waste carries toxic metals that can leach into soil and water.</p>
+   <h2 data-joke="E-waste: today’s cutting-edge chip, tomorrow’s landfill lasagna">E-waste: today's AI chips are tomorrow's toxic trash</h2>
+   <p data-joke="The race for faster chips retires servers after just a few years, the hardware version of ditching your phone because it’s “so last quarter.” One study in Nature Computational Science projects generative AI’s e-waste going from about 2,600 tonnes in 2023 to as much as 2.5 million tonnes a year by 2030 without countermeasures. That’s nearly a thousandfold. Toxic metals included at no extra charge.">The race for faster chips retires servers after just a few years. A 2024 study in Nature Computational Science projects generative AI's e-waste rising from about 2,600 tonnes in 2023 to as much as 2.5 million tonnes a year by 2030 without countermeasures — close to a thousandfold increase. E-waste carries toxic metals that can leach into soil and water.</p>
   </div>
   <div>
    <span class="tag">Generative-AI e-waste, tonnes per year</span>
@@ -269,8 +274,8 @@ input[type=number],select{font:16px Literata,Georgia,serif;width:100%;min-height
 </style>
 <section class="band" id="scale" style="background:var(--pan)">
  <div class="wrap">
-  <h2>Scale: one prompt looks harmless — billions a day do not</h2>
-  <p>Tech companies like to say a single text prompt uses only a few drops of water. But ChatGPT alone was answering more than 2.5 billion prompts a day by mid-2025. Set your own use below, then multiply it out. These are the companies' own best-case figures for plain text; images, video, long reasoning and model training cost far more.</p>
+  <h2 data-joke="Scale: “It’s only five drops of water,” said the flood">Scale: one prompt looks harmless — billions a day do not</h2>
+  <p data-joke="Tech companies love to point out that one prompt uses just a few drops of water. Adorable. ChatGPT alone was answering more than 2.5 billion prompts a day by mid-2025. Set your own use below and watch the drops pile up. These are the companies’ own best-case figures for plain text; images, video, long reasoning and training cost far more.">Tech companies like to say a single text prompt uses only a few drops of water. But ChatGPT alone was answering more than 2.5 billion prompts a day by mid-2025. Set your own use below, then multiply it out. These are the companies' own best-case figures for plain text; images, video, long reasoning and model training cost far more.</p>
   <div class="calc">
    <div>
     <label for="n">Your text prompts per day: <span id="nv"></span></label>
@@ -301,11 +306,11 @@ input[type=number],select{font:16px Literata,Georgia,serif;width:100%;min-height
 
 <section class="band" id="worse">
  <div class="wrap">
-  <h2>Why the real numbers are probably worse</h2>
+  <h2 data-joke="Why the real numbers are probably worse (spoiler: the companies did the maths)">Why the real numbers are probably worse</h2>
   <div class="facts">
-   <div><h3>The companies grade themselves</h3><p class="mute">Per-prompt figures come from Google and OpenAI's own disclosures, with no independent audit and no word on how long the "typical" prompt is.</p></div>
+   <div><h3 data-joke="The students grade their own homework">The companies grade themselves</h3><p class="mute">Per-prompt figures come from Google and OpenAI's own disclosures, with no independent audit and no word on how long the "typical" prompt is.</p></div>
    <div><h3>The hidden water is left out</h3><p class="mute">About 60% of data-centre water use happens at power plants, which most corporate figures don't count.</p></div>
-   <div><h3>Efficiency gets eaten by growth</h3><p class="mute">Google says energy per prompt fell 33× in a year. Its total emissions and water use still hit records, because cheaper AI just means far more AI.</p></div>
+   <div><h3 data-joke="Efficiency, meet appetite">Efficiency gets eaten by growth</h3><p class="mute">Google says energy per prompt fell 33× in a year. Its total emissions and water use still hit records, because cheaper AI just means far more AI.</p></div>
    <div><h3>Training isn't counted</h3><p class="mute">Per-prompt numbers skip the energy, water and chips used to build each model in the first place.</p></div>
    <div><h3>The harm is local</h3><p class="mute">Data centres are still about 0.5% of global CO₂, so the industry calls them small. But they cluster: a few towns absorb the water draw, the pollution and the bills.</p></div>
   </div>
@@ -318,7 +323,7 @@ input[type=number],select{font:16px Literata,Georgia,serif;width:100%;min-height
 <section class="band" id="act" style="background:var(--pan)">
  <div class="wrap two">
   <div>
-   <h2>What you can do</h2>
+   <h2 data-joke="What you can do (besides yelling at a cloud server)">What you can do</h2>
    <p>You can't unplug a data centre, but you can stop feeding the demand and make sure local decisions aren't made in the dark.</p>
   </div>
   <ul>
@@ -384,6 +389,18 @@ const $=i=>document.getElementById(i);
 const f=(x,d=1)=>x>=100?Math.round(x).toLocaleString():x.toFixed(d);
 const big=x=>x>=1e12?(x/1e12).toFixed(1)+' trillion':x>=1e9?(x/1e9).toFixed(1)+' billion':x>=1e6?(x/1e6).toFixed(1)+' million':Math.round(x).toLocaleString();
 const LPW=0.26/0.24,GPW=0.03/0.24;
+let funny=false;
+const J=[...document.querySelectorAll('[data-joke]')];
+J.forEach(e=>e.dataset.straight=e.textContent);
+const tones=[...document.querySelectorAll('.tone')];
+function setTone(f){
+ funny=f;
+ J.forEach(e=>e.textContent=f?e.dataset.joke:e.dataset.straight);
+ tones.forEach(b=>{b.textContent=f?'Make it serious':'Make it funny';b.setAttribute('aria-pressed',f)});
+ try{localStorage.setItem('aiTone',f?'funny':'serious')}catch(e){}
+ run();gpt();
+}
+tones.forEach(b=>b.addEventListener('click',()=>setTone(!funny)));
 function run(){
  const n=+$('n').value,wh=+$('m').value,u=Math.max(1,+$('u').value||1);
  $('nv').textContent=n;
@@ -394,13 +411,15 @@ function run(){
  $('mlc').textContent=`water — about ${f(ml/250,1)} glasses`;
  $('co').textContent=g>=1000?f(g/1000,2)+' kg':f(g,0)+' g';
  const tk=kwh*u,tl=ml*u/1000;
- $('sc').textContent=`${big(u)} people at your rate would burn ${big(tk)} kWh and ${big(tl)} litres of water a year — the yearly electricity of about ${big(tk/10500)} US homes.`;
+ $('sc').textContent=`${big(u)} people at your rate would burn ${big(tk)} kWh and ${big(tl)} litres of water a year — the yearly electricity of about ${big(tk/10500)} US homes.`+(funny?' All to be told “Great question!”':'');
+ if(funny)$('kwhc').textContent+=' (your phone is fine, the grid is not)';
 }
 const gk=2.5e9*0.34*365/1000,gl=2.5e9*0.34*LPW*365/1000;
-$('gpt').textContent=`2.5 billion prompts a day at 0.34 Wh is about ${big(gk)} kWh and ${big(gl)} litres of water a year — enough power for about ${big(gk/10500)} US homes, from one chatbot's plain text, before images, video, agents or training.`;
+function gpt(){$('gpt').textContent=`2.5 billion prompts a day at 0.34 Wh is about ${big(gk)} kWh and ${big(gl)} litres of water a year — enough power for about ${big(gk/10500)} US homes, from one chatbot's plain text, before images, video, agents or training.`+(funny?' Some of it, presumably, making emails sound less passive-aggressive.':'')}
 $('n').addEventListener('input',run);$('m').addEventListener('change',run);$('u').addEventListener('input',run);
 document.querySelectorAll('.presets button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.n)$('n').value=b.dataset.n;if(b.dataset.u)$('u').value=b.dataset.u;run()}));
-run();
+let saved=null;try{saved=localStorage.getItem('aiTone')}catch(e){}
+setTone(location.hash==='#funny'||saved==='funny');
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
