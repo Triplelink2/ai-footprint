@@ -28,6 +28,8 @@ p{margin:0 0 1em;max-width:68ch}a{color:var(--wat)}
 .wrap{max-width:1240px;margin:0 auto}
 .mute{color:var(--mute);font-size:15px}
 .scroll{overflow-x:auto}
+nav .scroll{scrollbar-width:none}nav .scroll::-webkit-scrollbar{display:none}
+.src{font-size:14px;color:var(--mute);max-width:1240px}.src a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -61,11 +63,11 @@ nav .tone{margin-left:auto}
  <div class="wrap">
   <div>
    <h1 data-joke="AI is drinking our water, eating the power grid and sending you the bill. So helpful!">AI is burning through our power, water and metal — and the bill is landing on everyone else</h1>
-   <p data-joke="Data centres slurped about 485 terawatt-hours of electricity in 2025, and the AI-focused ones grew their appetite 50% in one year, like a teenager who just discovered snacks. Emissions are up, power bills are up, and the neighbours’ air now comes with a subtle hint of diesel.">Data centres swallowed about 485 terawatt-hours of electricity in 2025, and AI-focused ones grew their use by half in a single year. Tech giants' emissions are climbing, neighbours' power bills are rising, and the air near these sites is getting dirtier.</p>
-   <p class="mute">Every figure links to the IEA, national labs, peer-reviewed studies or the companies' own reports. Updated December 2026.</p>
+   <p data-joke="Data centres slurped about 485 terawatt-hours of electricity in 2025, and the AI-focused ones grew their appetite 50% in one year, like a teenager who just discovered snacks. Emissions are up, power bills are up, and the neighbours’ air now comes with a subtle hint of diesel.">Data centres swallowed about 485 terawatt-hours of electricity in 2025, and AI-focused ones grew their use by half in a single year. Tech giants' emissions are climbing, neighbours' power bills are rising, and the power plants and generators behind it all are adding to air pollution.</p>
+   <p class="mute">Each section links to its sources: the IEA, national labs, academic studies, company reports and news coverage of them. Updated December 2026.</p>
    <p><button class="tone" type="button" aria-pressed="false">Make it funny</button></p>
   </div>
-  <svg viewBox="0 0 640 460" role="img" aria-label="Illustration of a data centre draining electricity, water and minerals from the land around it, with smoke, steam and e-waste flowing out">
+  <svg viewBox="0 104 640 356" role="img" aria-label="Illustration of a data centre draining electricity, water and minerals from the land around it, with smoke, steam and e-waste flowing out">
    <defs>
     <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d8f96"/><stop offset="1" stop-color="#5b5e66"/></linearGradient>
     <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d86a8"/><stop offset="1" stop-color="#2f4e69"/></linearGradient>
@@ -123,9 +125,9 @@ nav .tone{margin-left:auto}
 <section class="band stats" aria-label="Key figures">
  <div class="wrap">
   <div><b>+50%</b><span data-joke="jump in AI data-centre electricity in 2025 alone. Your gym gains could never (IEA)">jump in electricity used by AI-focused data centres in 2025 alone (IEA)</span></div>
-  <div><b class="r">+25%</b><span data-joke="rise in Microsoft’s emissions in 2025, largely from building AI data centres. The “carbon negative by 2030” plan is going great">rise in Microsoft's total emissions in 2025, largely from building AI data centres</span></div>
+  <div><b class="r">+25%</b><span data-joke="rise in Microsoft’s emissions in 2025, from building data centres and pausing some green-energy credits. The “carbon negative by 2030” plan is going great">rise in Microsoft's emissions in 2025, from building data centres and pausing some renewable-energy credits</span></div>
   <div><b>~$70</b><span data-joke="extra a month on PJM family bills by 2028, projected. Congrats, you’re an AI investor now (NRDC)">extra a month on family power bills in the PJM grid by 2028, projected (NRDC)</span></div>
-  <div><b class="r">1,300</b><span data-joke="estimated US premature deaths a year by 2030 from data-centre air pollution. We looked for a joke here. There isn’t one (UC Riverside, Caltech)">US premature deaths a year by 2030 from data-centre air pollution, estimated (UC Riverside, Caltech)</span></div>
+  <div><b class="r">1,300</b><span data-joke="US premature deaths in 2028 from data-centre air pollution, in a study’s high-growth scenario. We looked for a joke here. There isn’t one (UC Riverside, Caltech)">US premature deaths in 2028 from data-centre air pollution, in a study's high-growth scenario (UC Riverside, Caltech)</span></div>
  </div>
 </section>
 
@@ -145,9 +147,9 @@ blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--pow);fon
 <section class="band" id="power">
  <div class="wrap two">
   <div>
-   <h2 style="color:var(--pow)" data-joke="Power: AI treats the grid like an all-you-can-eat buffet">Power: AI is the fastest-growing drain on the grid</h2>
+   <h2 style="color:var(--pow)" data-joke="Power: AI treats the grid like an all-you-can-eat buffet">Power: AI's appetite grew by half in a single year</h2>
    <p data-joke="Data centres used about 415 TWh in 2024 and had grown about 12% a year since 2017. Then 2025 happened: up 17% to roughly 485 TWh, while AI-focused sites jumped 50%. That’s not a growth curve, that’s a wall.">Data centres used about 415 TWh in 2024, and their demand has grown about 12% a year since 2017. In 2025 it jumped 17% to roughly 485 TWh, while AI-focused facilities shot up 50%.</p>
-   <p>By 2030 the IEA expects data centres to need about as much electricity as all of Japan, with electricity demand linked specifically to AI set to triple. In the US, data centres alone account for nearly half of all new electricity demand to 2030.</p>
+   <p>By 2030 the IEA expects data centres to use about 950 to 1,000 TWh, more than all of Japan uses today, with use by AI-focused sites tripling from 2025. In the US, data centres alone account for nearly half of all new electricity demand to 2030.</p>
   </div>
   <div>
    <span class="tag">Global data-centre electricity, TWh (striped = projection)</span>
@@ -156,6 +158,7 @@ blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--pow);fon
    <div class="bars" id="hhbars"></div>
   </div>
  </div>
+ <p class="src wrap" style="padding-top:18px">Sources: <a href="https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA 2026</a> · <a href="https://www.iea.org/reports/energy-and-ai/executive-summary">IEA 2025</a> · <a href="https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/111926-ai-boom-set-to-double-data-center-power-demand-by-2030-iea">S&amp;P Global</a></p>
 </section>
 
 <section class="band" id="bills" style="background:var(--pan)">
@@ -169,19 +172,20 @@ blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--pow);fon
   <div class="facts">
    <div><span class="big" style="color:var(--pow)">$9.3 B</span><br><span class="mute">added to PJM capacity costs in one auction by data-centre forecasts</span></div>
    <div><span class="big" style="color:var(--pow)">~$70</span><br><span class="mute">extra a month per family by 2028, projected</span></div>
-   <div><span class="big" style="color:var(--pow)">$100–163 B</span><br><span class="mute">extra PJM consumers could pay through 2033 if nothing changes (NRDC estimates)</span></div>
+   <div><span class="big" style="color:var(--pow)">$163 B</span><br><span class="mute">extra PJM customers will pay through 2033 unless something changes (NRDC estimate)</span></div>
    <div><span class="big" style="color:var(--pow)">~5×</span><br><span class="mute">more state data-centre moratoria in Jan–Jul 2026 than all of 2025</span></div>
   </div>
  </div>
+ <p class="src wrap" style="padding-top:18px">Sources: <a href="https://www.nrdc.org/bio/tom-rutigliano/building-data-centers-without-breaking-pjm">NRDC</a> · <a href="https://www.utilitydive.com/news/solving-pjms-data-center-problem/805600/">Utility Dive</a> · <a href="https://www.yahoo.com/news/articles/energy-bills-likely-tick-again-084017412.html">New Jersey Monitor</a> · <a href="https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/111926-ai-boom-set-to-double-data-center-power-demand-by-2030-iea">S&amp;P Global</a></p>
 </section>
 
 <section class="band" id="carbon">
  <div class="wrap two">
   <div>
    <h2 data-joke="Carbon: “net zero” has entered the chat, and left">Carbon: AI is wrecking Big Tech's climate promises</h2>
-   <p data-joke="Every big AI company promised to cut emissions. Then they discovered AI. Microsoft’s total emissions rose 25% in 2025, mainly from building AI data centres. Google’s rose 18% by its own measure, its biggest jump on record, mostly from building AI chips and servers. Climate pledges: now with hallucinations.">Every big AI company pledged to cut emissions. In 2025, the AI build-out sent them the other way. Microsoft's total emissions rose 25%, which it put down mainly to building AI data centres. Google's rose 18%, its largest annual increase on record, driven largely by building AI chips and servers.</p>
+   <p data-joke="Microsoft and Google both promised to slash emissions. Then they discovered AI. Microsoft’s total emissions rose 25% in 2025, from building data centres and pausing some renewable-energy credits. Google’s rose 18% by its own measure, its biggest jump on record, mostly from building AI chips and servers. Climate pledges: now with hallucinations.">Microsoft and Google both pledged to slash emissions. In 2025, theirs went the other way. Microsoft's rose 25%, which it put down to building data centres and pausing purchases of some renewable-energy credits. Google's rose 18%, its largest annual increase on record, driven largely by building AI chips and servers.</p>
    <blockquote>"Sustainability solutions are not scaling fast enough to meet demand." — Microsoft's Brad Smith and Melanie Nakagawa, 2026 sustainability report</blockquote>
-   <p>Worldwide, data-centre electricity already produces about 180 million tonnes of CO₂ a year. In its 2025 Energy and AI report, the IEA expected gas and coal to cover over 40% of the extra power data centres need to 2030, pushing their emissions up to a peak of about 320 million tonnes.</p>
+   <p>Worldwide, data-centre electricity already produces about 180 million tonnes of CO₂ a year. Coal and gas supply about 60% of the electricity they physically use. The IEA's 2026 projections have data-centre emissions rising about 70% by 2030 and reaching around 350 million tonnes in 2035.</p>
   </div>
   <div>
    <span class="tag">Emission rises reported for 2025 (scopes differ)</span>
@@ -190,22 +194,24 @@ blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--pow);fon
    <div class="bars" id="mtbars"></div>
   </div>
  </div>
+ <p class="src wrap" style="padding-top:18px">Sources: <a href="https://fortune.com/2026/07/09/microsoft-carbon-emissions-2025-data-centers/">Fortune on Microsoft</a> · <a href="https://axios.com/2026/06/30/google-ai-boom-emissions-power-use">Axios on Google</a> · <a href="https://www.eweek.com/news/big-tech-emissions-ai-data-centers/">eWeek on Amazon</a> · <a href="https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA 2026</a> · <a href="https://www.iea.org/reports/energy-and-ai/executive-summary">IEA 2025</a> · <a href="https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/111926-ai-boom-set-to-double-data-center-power-demand-by-2030-iea">S&amp;P Global</a></p>
 </section>
 
 <section class="band" id="air" style="background:var(--pan)">
  <div class="wrap two">
   <div>
    <h2 style="color:var(--pow)">Air: the pollution drifts across state lines and into people's lungs</h2>
-   <p>Data centres run on power plants and rows of diesel backup generators. A UC Riverside and Caltech study estimates the resulting air pollution could cause about 1,300 premature deaths a year in the US by 2030 (range 940–1,590), along with roughly 600,000 asthma symptom cases.</p>
+   <p>Data centres run on power plants and rows of diesel backup generators. A UC Riverside and Caltech study estimates the resulting air pollution could cause about 1,300 premature deaths and 600,000 asthma symptom cases in the US in 2028 if data centres grow at the high end of forecasts.</p>
    <p>The pollution doesn't stay put. Emissions from backup generators in Northern Virginia's data-centre cluster reach Maryland, West Virginia, Pennsylvania, New York, New Jersey, Delaware and DC, costing an estimated $190–260 million a year in health damage.</p>
   </div>
   <div class="facts">
-   <div><span class="big" style="color:var(--pow)">$20 B+</span><br><span class="mute">yearly US public-health cost of data centres by 2028–2030, estimated</span></div>
-   <div><span class="big" style="color:var(--pow)">600,000</span><br><span class="mute">asthma symptom cases a year by 2030</span></div>
+   <div><span class="big" style="color:var(--pow)">$20 B+</span><br><span class="mute">US public-health cost of data centres in 2028, high-growth scenario</span></div>
+   <div><span class="big" style="color:var(--pow)">600,000</span><br><span class="mute">asthma symptom cases in 2028, high-growth scenario</span></div>
    <div><span class="big" style="color:var(--pow)">$25 B</span><br><span class="mute">environmental and health damage from US data-centre power in 2025, $3.7 B of it from AI (NBER)</span></div>
    <div><span class="big" style="color:var(--pow)">6</span><br><span class="mute">states plus DC reached by Northern Virginia's generator pollution</span></div>
   </div>
  </div>
+ <p class="src wrap" style="padding-top:18px">Sources: <a href="https://arxiv.org/abs/2412.06288">The Unpaid Toll study</a> · <a href="https://eas.caltech.edu/news/air-pollution-and-the-public-health-costs-of-ai">Caltech</a> · <a href="https://fortune.com/2026/04/21/data-centers-environmental-health-costs-25-billion/">Fortune on the NBER study</a></p>
 </section>
 
 <section class="band" id="water">
@@ -225,12 +231,13 @@ blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--pow);fon
    </div>
   </div>
  </div>
+ <p class="src wrap" style="padding-top:18px">Sources: <a href="https://www.civilbeat.org/2025/08/data-centers-consume-massive-amounts-of-water-companies-rarely-say-exactly-how-much/">Berkeley Lab, via Civil Beat</a> · <a href="https://www.bloomberg.com/graphics/2025-ai-impacts-data-centers-water-data/">Bloomberg</a> · <a href="https://axios.com/2026/06/30/google-ai-boom-emissions-power-use">Axios on Google</a> · <a href="https://www.eesi.org/articles/view/data-centers-and-water-consumption">EESI</a></p>
 </section>
 
 <section class="band" id="metals" style="background:var(--pan)">
  <div class="wrap two">
   <div>
-   <h2 style="color:var(--cu)" data-joke="Metals: we’re digging up the planet so a robot can write your cover letter">Metals: AI is digging up the earth faster than mines can keep up</h2>
+   <h2 style="color:var(--cu)" data-joke="Metals: we’re digging up the planet so a robot can write your cover letter">Metals: AI is piling onto a copper supply that's already falling short</h2>
    <p data-joke="Copper runs through every cable, busbar and cooling loop, and AI wants a lot of it: 330,000–420,000 tonnes by 2030 (Macquarie), up to about 1.1 million tonnes a year (Sprott), close to 3% of global demand. The IEA expects mines to meet only about 70% of copper demand in 2035. Keep an eye on your plumbing.">Copper carries power through every cable, busbar and cooling loop. Estimates of the copper data centres will need by 2030 range from 330,000–420,000 tonnes (Macquarie) up to about 1.1 million tonnes a year (Sprott), close to 3% of global demand. The IEA projects existing and planned mines will meet only about 70% of copper demand in 2035.</p>
    <p>The chips depend on scarce elements — gallium, germanium, tantalum, indium and rare earths — mined and refined in a handful of countries, with supply chains that are easy to choke off.</p>
   </div>
@@ -241,6 +248,7 @@ blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--pow);fon
    <div class="facts" id="minerals"></div>
   </div>
  </div>
+ <p class="src wrap" style="padding-top:18px">Sources: <a href="https://www.tomshardware.com/tech-industry/why-copper-markets-are-feeling-the-pinch">Tom's Hardware</a> · <a href="https://www.tomshardware.com/tech-industry/ai-data-center-buildout-pushes-copper-toward-shortages-analysts-warn">Tom's Hardware on shortages</a> · <a href="https://fpanalytics.foreignpolicy.com/wp-content/uploads/sites/5/2025/10/FPA-JCDREAM-October-2025-Part-2-final.pdf">FP Analytics</a></p>
 </section>
 
 <section class="band" id="waste">
@@ -254,6 +262,7 @@ blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--pow);fon
    <div class="bars" id="ewbars"></div>
   </div>
  </div>
+ <p class="src wrap" style="padding-top:18px">Sources: <a href="https://spectrum.ieee.org/e-waste-2669544726">IEEE Spectrum</a></p>
 </section>
 
 <style>
@@ -302,6 +311,7 @@ input[type=number],select{font:16px Literata,Georgia,serif;width:100%;min-height
    </div>
   </div>
  </div>
+ <p class="src wrap" style="padding-top:18px">Sources: <a href="https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference">Google</a> · <a href="https://towardsdatascience.com/is-googles-reveal-of-geminis-impact-progress-or-greenwashing/">Towards Data Science</a> · <a href="https://techround.co.uk/?p=133410">TechRound</a></p>
 </section>
 
 <section class="band" id="worse">
@@ -312,17 +322,18 @@ input[type=number],select{font:16px Literata,Georgia,serif;width:100%;min-height
    <div><h3>The hidden water is left out</h3><p class="mute">About 60% of data-centre water use happens at power plants, which most corporate figures don't count.</p></div>
    <div><h3 data-joke="Efficiency, meet appetite">Efficiency gets eaten by growth</h3><p class="mute">Google says energy per prompt fell 33× in a year. Its total emissions and water use still hit records, because cheaper AI just means far more AI.</p></div>
    <div><h3>Training isn't counted</h3><p class="mute">Per-prompt numbers skip the energy, water and chips used to build each model in the first place.</p></div>
-   <div><h3>The harm is local</h3><p class="mute">Data centres are still about 0.5% of global CO₂, so the industry calls them small. But they cluster: a few towns absorb the water draw, the pollution and the bills.</p></div>
+   <div><h3>The harm is local</h3><p class="mute">Data centres are still only about 0.5% of global CO₂, and the IEA expects them to stay under 1.5% of energy emissions. But they cluster: a few towns absorb the water draw, the pollution and the bills.</p></div>
   </div>
  </div>
+ <p class="src wrap" style="padding-top:18px">Sources: <a href="https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference">Google</a> · <a href="https://www.bloomberg.com/graphics/2025-ai-impacts-data-centers-water-data/">Bloomberg</a> · <a href="https://axios.com/2026/06/30/google-ai-boom-emissions-power-use">Axios on Google</a> · <a href="https://www.iea.org/reports/energy-and-ai/executive-summary">IEA 2025</a></p>
 </section>
 
 <section class="band" id="confession" style="background:#10131a;color:#e8ebf0">
  <div class="wrap two">
   <div>
    <h2 style="color:#ff5a5f" data-joke="Confession: this website about AI’s appetite was built by… AI. Yes, we see it.">Confession: this site was built with AI too</h2>
-   <p data-joke="Every word, chart and line of code here was written by Claude, an AI model, plus a separate AI fact-checker. And every month, an AI comes back to update the numbers and adds its own bill to the tally below. Each request drags a huge conversation along with it, the expensive kind. Do as we say, not as we did.">Every word, chart and line of code here was written by Claude, an AI model made by Anthropic, including a separate AI agent that spent about 26 minutes fact-checking it. Every month an AI refresh checks the figures again, and adds its own work to the running total below. Each request carries a long conversation and many files with it, the most energy-hungry kind of AI use.</p>
-   <p style="opacity:.85">Anthropic doesn't publish per-request energy figures, so this is a rough estimate. Epoch AI calculates that a request with a long input uses about 2.5 Wh, and one with a very long input about 40 Wh. Water and CO₂ use Google's per-Wh ratios. Model training, GitHub's hosting and your visit are not counted.</p>
+   <p data-joke="Every word, chart and line of code here was written by Claude, an AI model, plus a separate AI fact-checker, plus a newer Claude that came back to correct the first one. And every month, an AI comes back to update the numbers and adds its own bill to the tally below. Each request drags a huge conversation along with it, the expensive kind. Do as we say, not as we did.">Every word, chart and line of code here was written by Claude, an AI model made by Anthropic, including a separate AI agent that spent about 26 minutes fact-checking it. Claude Opus 5.5 built the site; Opus 5.6 re-checked and corrected it. Every month an AI refresh checks the figures again, and adds its own work to the running total below. Each request carries a long conversation and many files with it, the most energy-hungry kind of AI use.</p>
+   <p style="opacity:.85">Anthropic doesn't publish per-request energy figures, so this is a rough estimate. Epoch AI calculates that a request with a long input uses about 2.5 Wh, and one with a very long input about 40 Wh. Those figures are for an older ChatGPT model and ignore the reuse of already-processed text, so the top of our range is probably too high: another research group's estimate puts a one-to-two-hour coding session with Claude Opus 5 at about 43 Wh. Water and CO₂ use Google's per-Wh ratios. Model training, GitHub's hosting and your visit are not counted.</p>
    <p style="opacity:.85" id="bt"></p>
   </div>
   <div>
@@ -335,6 +346,7 @@ input[type=number],select{font:16px Literata,Georgia,serif;width:100%;min-height
    <p style="opacity:.85;margin-top:18px" data-joke="Small for one site. Now picture every company “building with AI” at once.">Small for one website. The problem is millions of people and companies now building everything this way.</p>
   </div>
  </div>
+ <p class="src wrap" style="color:#a3abb8;padding-top:18px">Sources: <a href="https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use">Epoch AI</a> · <a href="https://projetcelsius.com/en/blog/claude-carbon-footprint/">CLEER estimate, via Projet Celsius</a> · <a href="https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference">Google</a></p>
 </section>
 
 <style>
@@ -359,6 +371,7 @@ input[type=number],select{font:16px Literata,Georgia,serif;width:100%;min-height
 <style>
 #sources ol{padding-left:1.2em;columns:2 320px;column-gap:48px;font-size:15px}
 #sources li{margin-bottom:8px;break-inside:avoid}
+#fixes{padding-left:1.2em;max-width:70ch;font-size:16px}
 footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 </style>
 <section class="band" id="sources">
@@ -394,7 +407,18 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
    <li><a href="https://fpanalytics.foreignpolicy.com/wp-content/uploads/sites/5/2025/10/FPA-JCDREAM-October-2025-Part-2-final.pdf">Foreign Policy Analytics — AI and the critical minerals crunch</a></li>
    <li><a href="https://www.fastcompany.com/91389228/google-did-the-math-on-ais-energy-footprint">Fast Company — Google's per-prompt figures</a></li>
    <li><a href="https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use">Epoch AI — How much energy does ChatGPT use? (long-input estimates)</a></li>
+   <li><a href="https://projetcelsius.com/en/blog/claude-carbon-footprint/">Projet Celsius — What is Claude's carbon footprint? (CLEER estimates, not peer reviewed)</a></li>
   </ol>
+  <h3 id="log" style="margin-top:32px">Corrections</h3>
+  <p><b>22 December 2026.</b> A re-check found errors in earlier versions of this page, now fixed:</p>
+  <ul id="fixes">
+   <li>Deaths and asthma cases from air pollution were dated 2030. The current study gives them for 2028, under high growth.</li>
+   <li>Data-centre emissions were shown peaking at 320 million tonnes in 2030. The IEA's newer projection is about 350 million in 2035.</li>
+   <li>PJM costs were shown as "$100–163 billion." Those were two different NRDC figures, not a range. The estimate of added cost is $163 billion.</li>
+   <li>Microsoft's 25% rise was blamed only on data centres. It also paused buying some renewable-energy credits.</li>
+   <li>Striping that marks projections was missing from the charts.</li>
+   <li>A chart bar for a 5-million-home data centre had no source here and was removed.</li>
+  </ul>
  </div>
 </section>
 <footer class="band" style="padding-block:24px"><div class="wrap">What AI takes · an independent site on the environmental and public cost of artificial intelligence · figures are the latest published estimates and are checked monthly.</div></footer>
@@ -402,11 +426,11 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 <script>
 {
 const P='var(--pow)',W='var(--wat)',C='var(--cu)',G='#545b68';
-const bars=(id,rows,max)=>{document.getElementById(id).innerHTML=rows.map(r=>`<div class="row"><span>${r[0]}</span><div class="bw"><div class="bar${r[3]?' est':''}" style="width:${r[1]/max*62}%;background:${r[2]}"></div><em>${r[4]||r[1].toLocaleString()}</em></div></div>`).join('')};
-bars('powbars',[['2024',415,P],['2025',485,P],['2030',950,P,1],['2035',1200,P,1]],1200);
-bars('hhbars',[['Typical AI',100000,P,0,'100,000 homes'],['Being built',2000000,P,1,'2 million'],['Announced',5000000,P,1,'5 million']],5000000);
+const bars=(id,rows,max)=>{document.getElementById(id).innerHTML=rows.map(r=>`<div class="row"><span>${r[0]}</span><div class="bw"><div class="bar${r[3]?' est':''}" style="width:${r[1]/max*62}%;background-color:${r[2]}"></div><em>${r[4]||r[1].toLocaleString()}</em></div></div>`).join('')};
+bars('powbars',[['2024',415,P],['2025',485,P],['2030',1000,P,1,'950–1,000']],1000);
+bars('hhbars',[['Typical AI',100000,P,0,'100,000 homes'],['Largest being built',2000000,P,1,'2 million']],2000000);
 bars('cobars',[['Microsoft',25,P,0,'+25% total'],['Google',18,P,0,'+18% (ambition-based), a record'],['Amazon',34,P,0,'+34% (electricity-linked)']],34);
-bars('mtbars',[['Today',180,G,0,'~180'],['2030 peak',320,G,1,'~320']],320);
+bars('mtbars',[['Today',180,G,0,'~180'],['2035',350,G,1,'~350']],350);
 bars('watbars',[['Indirect',211,W,0,'211 · power plants'],['Direct',17,W,0,'17 · cooling']],211);
 bars('cubars',[['Macquarie',375,C,1,'330–420'],['Wood Mac.',700,C,1,'~700 (to 2030)'],['Sprott',1100,C,1,'~1,100 / yr']],1100);
 bars('ewbars',[['2023',2600,G,0,'2,600'],['2030 low',400000,G,1,'400,000'],['2030 high',2500000,G,1,'2.5 million']],2500000);
@@ -447,7 +471,8 @@ $('n').addEventListener('input',run);$('m').addEventListener('change',run);$('u'
 document.querySelectorAll('.presets button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.n)$('n').value=b.dataset.n;if(b.dataset.u)$('u').value=b.dataset.u;run()}));
 // Running tally of AI work on this site. Monthly refreshes append an entry.
 const BUILD=[
- {date:'2026-12',what:'Built and fact-checked',requests:150}
+ {date:'2026-12',what:'Built and fact-checked',requests:150},
+ {date:'2026-12',what:'Opus 5.6 review and corrections',requests:25}
 ];
 {
  const n=BUILD.reduce((a,b)=>a+b.requests,0),lo=n*2.5,hi=n*40,r=x=>x<10?x.toFixed(1):Math.round(x).toLocaleString();
@@ -457,8 +482,8 @@ const BUILD=[
  $('bw').textContent=`${r(lo*LPW/1000)}–${r(hi*LPW/1000)} L`;
  $('bwc').textContent=`water, up to about ${Math.round(hi*LPW/250).toLocaleString()} glasses`;
  $('bc').textContent=hi*GPW>=1000?`${r(lo*GPW/1000)}–${r(hi*GPW/1000)} kg`:`${Math.round(lo*GPW)}–${Math.round(hi*GPW)} g`;
- const runs=BUILD.length-1;
- $('bt').textContent=runs?`Includes ${runs} monthly refresh${runs>1?'es':''} since the site was built, most recently ${BUILD[BUILD.length-1].date}.`:'Monthly refreshes are added here as they run.';
+ const mr=BUILD.filter(b=>b.what==='Monthly refresh'),runs=mr.length;
+ $('bt').textContent=runs?`Includes ${runs} monthly refresh${runs>1?'es':''} since the site was built, most recently ${mr[runs-1].date}.`:'Monthly refreshes are added here as they run.';
 }
 let saved=null;try{saved=localStorage.getItem('aiTone')}catch(e){}
 setTone(location.hash==='#funny'||saved==='funny',true);
